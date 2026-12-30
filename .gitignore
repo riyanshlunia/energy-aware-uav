@@ -1,0 +1,28 @@
+# Reruns and local tooling
+/runs/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ruff_cache/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+*.log
+# Research drafts, attachments and local archives stay off GitHub.
+*.tex
+*.bib
+*.cls
+*.pdf
+*.docx
+*.pptx
+*.zip
+/private/
+/paper/
+/manuscript/
+/review/
+/raw/
