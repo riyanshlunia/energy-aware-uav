@@ -1,0 +1,7 @@
+world,a,b,diff,lo,hi
+nominal,nominal,quantile,0.1615,0.14975,0.1735
+nominal,shift,quantile,-0.217,-0.23,-0.20425
+nominal,shift,nominal,-0.3785,-0.3935,-0.364
+shift,nominal,quantile,0.05575,0.048,0.064
+shift,shift,quantile,-0.1385,-0.14975,-0.127
+shift,shift,nominal,-0.19425,-0.20675,-0.182

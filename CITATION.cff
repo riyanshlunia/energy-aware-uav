@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Cite this software release and include the commit hash when reporting numerical results."
+type: software
+title: "Energy-Aware UAV: A reproducible fixed-wing mission planning benchmark"
+authors:
+  - name: "Energy-Aware UAV contributors"
+repository-code: "https://github.com/riyanshlunia/energy-aware-uav"
+version: "1.0.0"
+keywords:
+  - fixed-wing UAV
+  - energy forecasting
+  - path planning
+  - reserve risk
+  - reproducible research
+abstract: >-
+  A numerical benchmark for testing how forecast accuracy, route selection,
+  early returns and launch decisions affect reserve risk and completed
+  inspections in a simulated fixed-wing mission.

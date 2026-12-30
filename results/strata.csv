@@ -1,0 +1,241 @@
+model,policy,group,offered,launch,mission,home,rc,violation,factor
+Forest,Adaptive,cross-dominant,364,215,195,215,178,17,wind_type
+Forest,Adaptive,eastward,307,200,169,200,144,25,wind_type
+Forest,Adaptive,westward,329,158,154,158,140,14,wind_type
+Forest,Adaptive90,cross-dominant,364,91,91,91,90,1,wind_type
+Forest,Adaptive90,eastward,307,108,106,108,99,7,wind_type
+Forest,Adaptive90,westward,329,46,46,46,45,1,wind_type
+Forest,Static,cross-dominant,364,215,214,214,171,44,wind_type
+Forest,Static,eastward,307,200,191,191,131,69,wind_type
+Forest,Static,westward,329,158,158,158,139,19,wind_type
+Forest,Static90,cross-dominant,364,91,91,91,90,1,wind_type
+Forest,Static90,eastward,307,108,107,107,95,13,wind_type
+Forest,Static90,westward,329,46,46,46,45,1,wind_type
+Hybrid,Adaptive,cross-dominant,364,240,220,240,206,14,wind_type
+Hybrid,Adaptive,eastward,307,172,158,172,146,12,wind_type
+Hybrid,Adaptive,westward,329,196,180,196,165,15,wind_type
+Hybrid,Adaptive90,cross-dominant,364,135,135,135,134,1,wind_type
+Hybrid,Adaptive90,eastward,307,110,110,110,103,7,wind_type
+Hybrid,Adaptive90,westward,329,108,108,108,108,0,wind_type
+Hybrid,Static,cross-dominant,364,240,240,240,203,37,wind_type
+Hybrid,Static,eastward,307,172,170,170,141,31,wind_type
+Hybrid,Static,westward,329,196,196,196,165,31,wind_type
+Hybrid,Static90,cross-dominant,364,135,135,135,134,1,wind_type
+Hybrid,Static90,eastward,307,110,110,110,102,8,wind_type
+Hybrid,Static90,westward,329,108,108,108,108,0,wind_type
+Linear,Adaptive,cross-dominant,364,237,217,237,203,14,wind_type
+Linear,Adaptive,eastward,307,175,161,175,149,12,wind_type
+Linear,Adaptive,westward,329,182,173,182,157,16,wind_type
+Linear,Adaptive90,cross-dominant,364,136,136,136,134,2,wind_type
+Linear,Adaptive90,eastward,307,116,116,116,109,7,wind_type
+Linear,Adaptive90,westward,329,103,103,103,103,0,wind_type
+Linear,Static,cross-dominant,364,237,237,237,200,37,wind_type
+Linear,Static,eastward,307,175,173,173,144,31,wind_type
+Linear,Static,westward,329,182,182,182,157,25,wind_type
+Linear,Static90,cross-dominant,364,136,136,136,134,2,wind_type
+Linear,Static90,eastward,307,116,116,116,108,8,wind_type
+Linear,Static90,westward,329,103,103,103,103,0,wind_type
+Physics,Adaptive,cross-dominant,364,313,250,313,226,24,wind_type
+Physics,Adaptive,eastward,307,254,189,254,163,26,wind_type
+Physics,Adaptive,westward,329,270,211,270,187,24,wind_type
+Physics,Adaptive90,cross-dominant,364,137,137,137,136,1,wind_type
+Physics,Adaptive90,eastward,307,112,112,112,106,6,wind_type
+Physics,Adaptive90,westward,329,110,110,110,109,1,wind_type
+Physics,Static,cross-dominant,364,313,302,302,221,92,wind_type
+Physics,Static,eastward,307,254,232,232,156,98,wind_type
+Physics,Static,westward,329,270,262,262,186,84,wind_type
+Physics,Static90,cross-dominant,364,137,137,137,136,1,wind_type
+Physics,Static90,eastward,307,112,112,112,105,7,wind_type
+Physics,Static90,westward,329,110,110,110,109,1,wind_type
+Pooled,Adaptive,cross-dominant,364,333,255,333,212,43,wind_type
+Pooled,Adaptive,eastward,307,274,191,274,150,41,wind_type
+Pooled,Adaptive,westward,329,288,212,288,175,37,wind_type
+Pooled,Adaptive90,cross-dominant,364,92,92,92,91,1,wind_type
+Pooled,Adaptive90,eastward,307,75,75,75,70,5,wind_type
+Pooled,Adaptive90,westward,329,71,71,71,67,4,wind_type
+Pooled,Static,cross-dominant,364,333,300,300,188,145,wind_type
+Pooled,Static,eastward,307,274,229,229,136,138,wind_type
+Pooled,Static,westward,329,288,254,254,161,127,wind_type
+Pooled,Static90,cross-dominant,364,92,92,92,91,1,wind_type
+Pooled,Static90,eastward,307,75,75,75,70,5,wind_type
+Pooled,Static90,westward,329,71,71,71,67,4,wind_type
+Forest,Adaptive,<3500 m,488,250,232,250,212,20,length_bin
+Forest,Adaptive,>=3500 m,512,323,286,323,250,36,length_bin
+Forest,Adaptive90,<3500 m,488,89,88,89,86,2,length_bin
+Forest,Adaptive90,>=3500 m,512,156,155,156,148,7,length_bin
+Forest,Static,<3500 m,488,250,243,243,203,47,length_bin
+Forest,Static,>=3500 m,512,323,320,320,238,85,length_bin
+Forest,Static90,<3500 m,488,89,88,88,86,3,length_bin
+Forest,Static90,>=3500 m,512,156,156,156,144,12,length_bin
+Hybrid,Adaptive,<3500 m,488,303,276,303,256,20,length_bin
+Hybrid,Adaptive,>=3500 m,512,305,282,305,261,21,length_bin
+Hybrid,Adaptive90,<3500 m,488,173,173,173,170,3,length_bin
+Hybrid,Adaptive90,>=3500 m,512,180,180,180,175,5,length_bin
+Hybrid,Static,<3500 m,488,303,301,301,253,50,length_bin
+Hybrid,Static,>=3500 m,512,305,305,305,256,49,length_bin
+Hybrid,Static90,<3500 m,488,173,173,173,169,4,length_bin
+Hybrid,Static90,>=3500 m,512,180,180,180,175,5,length_bin
+Linear,Adaptive,<3500 m,488,295,272,295,252,20,length_bin
+Linear,Adaptive,>=3500 m,512,299,279,299,257,22,length_bin
+Linear,Adaptive90,<3500 m,488,173,173,173,170,3,length_bin
+Linear,Adaptive90,>=3500 m,512,182,182,182,176,6,length_bin
+Linear,Static,<3500 m,488,295,293,293,249,46,length_bin
+Linear,Static,>=3500 m,512,299,299,299,252,47,length_bin
+Linear,Static90,<3500 m,488,173,173,173,169,4,length_bin
+Linear,Static90,>=3500 m,512,182,182,182,176,6,length_bin
+Physics,Adaptive,<3500 m,488,413,324,413,283,41,length_bin
+Physics,Adaptive,>=3500 m,512,424,326,424,293,33,length_bin
+Physics,Adaptive90,<3500 m,488,174,174,174,170,4,length_bin
+Physics,Adaptive90,>=3500 m,512,185,185,185,181,4,length_bin
+Physics,Static,<3500 m,488,413,388,388,277,136,length_bin
+Physics,Static,>=3500 m,512,424,408,408,286,138,length_bin
+Physics,Static90,<3500 m,488,174,174,174,169,5,length_bin
+Physics,Static90,>=3500 m,512,185,185,185,181,4,length_bin
+Pooled,Adaptive,<3500 m,488,441,327,441,258,69,length_bin
+Pooled,Adaptive,>=3500 m,512,454,331,454,279,52,length_bin
+Pooled,Adaptive90,<3500 m,488,114,114,114,109,5,length_bin
+Pooled,Adaptive90,>=3500 m,512,124,124,124,119,5,length_bin
+Pooled,Static,<3500 m,488,441,385,385,233,208,length_bin
+Pooled,Static,>=3500 m,512,454,398,398,252,202,length_bin
+Pooled,Static90,<3500 m,488,114,114,114,109,5,length_bin
+Pooled,Static90,>=3500 m,512,124,124,124,119,5,length_bin
+Forest,Adaptive,-1,342,202,184,202,166,18,blocked
+Forest,Adaptive,0,339,178,159,178,141,18,blocked
+Forest,Adaptive,1,319,193,175,193,155,20,blocked
+Forest,Adaptive90,-1,342,84,84,84,81,3,blocked
+Forest,Adaptive90,0,339,74,72,74,69,3,blocked
+Forest,Adaptive90,1,319,87,87,87,84,3,blocked
+Forest,Static,-1,342,202,198,198,159,43,blocked
+Forest,Static,0,339,178,175,175,136,42,blocked
+Forest,Static,1,319,193,190,190,146,47,blocked
+Forest,Static90,-1,342,84,84,84,80,4,blocked
+Forest,Static90,0,339,74,73,73,69,5,blocked
+Forest,Static90,1,319,87,87,87,81,6,blocked
+Hybrid,Adaptive,-1,342,213,199,213,183,16,blocked
+Hybrid,Adaptive,0,339,186,168,186,155,13,blocked
+Hybrid,Adaptive,1,319,209,191,209,179,12,blocked
+Hybrid,Adaptive90,-1,342,125,125,125,121,4,blocked
+Hybrid,Adaptive90,0,339,102,102,102,101,1,blocked
+Hybrid,Adaptive90,1,319,126,126,126,123,3,blocked
+Hybrid,Static,-1,342,213,212,212,179,34,blocked
+Hybrid,Static,0,339,186,185,185,152,34,blocked
+Hybrid,Static,1,319,209,209,209,178,31,blocked
+Hybrid,Static90,-1,342,125,125,125,121,4,blocked
+Hybrid,Static90,0,339,102,102,102,100,2,blocked
+Hybrid,Static90,1,319,126,126,126,123,3,blocked
+Linear,Adaptive,-1,342,210,198,210,182,16,blocked
+Linear,Adaptive,0,339,181,164,181,151,13,blocked
+Linear,Adaptive,1,319,203,189,203,176,13,blocked
+Linear,Adaptive90,-1,342,127,127,127,124,3,blocked
+Linear,Adaptive90,0,339,103,103,103,101,2,blocked
+Linear,Adaptive90,1,319,125,125,125,121,4,blocked
+Linear,Static,-1,342,210,209,209,178,32,blocked
+Linear,Static,0,339,181,180,180,148,33,blocked
+Linear,Static,1,319,203,203,203,175,28,blocked
+Linear,Static90,-1,342,127,127,127,124,3,blocked
+Linear,Static90,0,339,103,103,103,100,3,blocked
+Linear,Static90,1,319,125,125,125,121,4,blocked
+Physics,Adaptive,-1,342,294,230,294,201,29,blocked
+Physics,Adaptive,0,339,269,203,269,181,22,blocked
+Physics,Adaptive,1,319,274,217,274,194,23,blocked
+Physics,Adaptive90,-1,342,125,125,125,122,3,blocked
+Physics,Adaptive90,0,339,105,105,105,104,1,blocked
+Physics,Adaptive90,1,319,129,129,129,125,4,blocked
+Physics,Static,-1,342,294,282,282,195,99,blocked
+Physics,Static,0,339,269,255,255,176,93,blocked
+Physics,Static,1,319,274,259,259,192,82,blocked
+Physics,Static90,-1,342,125,125,125,122,3,blocked
+Physics,Static90,0,339,105,105,105,103,2,blocked
+Physics,Static90,1,319,129,129,129,125,4,blocked
+Pooled,Adaptive,-1,342,311,233,311,192,41,blocked
+Pooled,Adaptive,0,339,292,208,292,164,44,blocked
+Pooled,Adaptive,1,319,292,217,292,181,36,blocked
+Pooled,Adaptive90,-1,342,86,86,86,85,1,blocked
+Pooled,Adaptive90,0,339,70,70,70,66,4,blocked
+Pooled,Adaptive90,1,319,82,82,82,77,5,blocked
+Pooled,Static,-1,342,311,283,283,175,136,blocked
+Pooled,Static,0,339,292,248,248,145,147,blocked
+Pooled,Static,1,319,292,252,252,165,127,blocked
+Pooled,Static90,-1,342,86,86,86,85,1,blocked
+Pooled,Static90,0,339,70,70,70,66,4,blocked
+Pooled,Static90,1,319,82,82,82,77,5,blocked
+Forest,Adaptive,<1.13,503,284,282,284,271,11,shock_bin
+Forest,Adaptive,>=1.13,497,289,236,289,191,45,shock_bin
+Forest,Adaptive90,<1.13,503,117,117,117,117,0,shock_bin
+Forest,Adaptive90,>=1.13,497,128,126,128,117,9,shock_bin
+Forest,Static,<1.13,503,284,284,284,268,16,shock_bin
+Forest,Static,>=1.13,497,289,279,279,173,116,shock_bin
+Forest,Static90,<1.13,503,117,117,117,117,0,shock_bin
+Forest,Static90,>=1.13,497,128,127,127,113,15,shock_bin
+Hybrid,Adaptive,<1.13,503,310,310,310,308,2,shock_bin
+Hybrid,Adaptive,>=1.13,497,298,248,298,209,39,shock_bin
+Hybrid,Adaptive90,<1.13,503,176,176,176,176,0,shock_bin
+Hybrid,Adaptive90,>=1.13,497,177,177,177,169,8,shock_bin
+Hybrid,Static,<1.13,503,310,310,310,308,2,shock_bin
+Hybrid,Static,>=1.13,497,298,296,296,201,97,shock_bin
+Hybrid,Static90,<1.13,503,176,176,176,176,0,shock_bin
+Hybrid,Static90,>=1.13,497,177,177,177,168,9,shock_bin
+Linear,Adaptive,<1.13,503,302,302,302,300,2,shock_bin
+Linear,Adaptive,>=1.13,497,292,249,292,209,40,shock_bin
+Linear,Adaptive90,<1.13,503,177,177,177,177,0,shock_bin
+Linear,Adaptive90,>=1.13,497,178,178,178,169,9,shock_bin
+Linear,Static,<1.13,503,302,302,302,300,2,shock_bin
+Linear,Static,>=1.13,497,292,290,290,201,91,shock_bin
+Linear,Static90,<1.13,503,177,177,177,177,0,shock_bin
+Linear,Static90,>=1.13,497,178,178,178,168,10,shock_bin
+Physics,Adaptive,<1.13,503,420,397,420,368,29,shock_bin
+Physics,Adaptive,>=1.13,497,417,253,417,208,45,shock_bin
+Physics,Adaptive90,<1.13,503,180,180,180,180,0,shock_bin
+Physics,Adaptive90,>=1.13,497,179,179,179,171,8,shock_bin
+Physics,Static,<1.13,503,420,420,420,367,53,shock_bin
+Physics,Static,>=1.13,497,417,376,376,196,221,shock_bin
+Physics,Static90,<1.13,503,180,180,180,180,0,shock_bin
+Physics,Static90,>=1.13,497,179,179,179,170,9,shock_bin
+Pooled,Adaptive,<1.13,503,449,405,449,349,56,shock_bin
+Pooled,Adaptive,>=1.13,497,446,253,446,188,65,shock_bin
+Pooled,Adaptive90,<1.13,503,108,108,108,108,0,shock_bin
+Pooled,Adaptive90,>=1.13,497,130,130,130,120,10,shock_bin
+Pooled,Static,<1.13,503,449,445,445,324,125,shock_bin
+Pooled,Static,>=1.13,497,446,338,338,161,285,shock_bin
+Pooled,Static90,<1.13,503,108,108,108,108,0,shock_bin
+Pooled,Static90,>=1.13,497,130,130,130,120,10,shock_bin
+Forest,Adaptive,<1.28,516,112,68,112,50,18,budget_bin
+Forest,Adaptive,>=1.28,484,461,450,461,412,38,budget_bin
+Forest,Adaptive90,<1.28,516,0,0,0,0,0,budget_bin
+Forest,Adaptive90,>=1.28,484,245,243,245,234,9,budget_bin
+Forest,Static,<1.28,516,112,103,103,43,69,budget_bin
+Forest,Static,>=1.28,484,461,460,460,398,63,budget_bin
+Forest,Static90,<1.28,516,0,0,0,0,0,budget_bin
+Forest,Static90,>=1.28,484,245,244,244,230,15,budget_bin
+Hybrid,Adaptive,<1.28,516,124,90,124,80,10,budget_bin
+Hybrid,Adaptive,>=1.28,484,484,468,484,437,31,budget_bin
+Hybrid,Adaptive90,<1.28,516,0,0,0,0,0,budget_bin
+Hybrid,Adaptive90,>=1.28,484,353,353,353,345,8,budget_bin
+Hybrid,Static,<1.28,516,124,123,123,78,46,budget_bin
+Hybrid,Static,>=1.28,484,484,483,483,431,53,budget_bin
+Hybrid,Static90,<1.28,516,0,0,0,0,0,budget_bin
+Hybrid,Static90,>=1.28,484,353,353,353,344,9,budget_bin
+Linear,Adaptive,<1.28,516,111,84,111,73,11,budget_bin
+Linear,Adaptive,>=1.28,484,483,467,483,436,31,budget_bin
+Linear,Adaptive90,<1.28,516,0,0,0,0,0,budget_bin
+Linear,Adaptive90,>=1.28,484,355,355,355,346,9,budget_bin
+Linear,Static,<1.28,516,111,110,110,71,40,budget_bin
+Linear,Static,>=1.28,484,483,482,482,430,53,budget_bin
+Linear,Static90,<1.28,516,0,0,0,0,0,budget_bin
+Linear,Static90,>=1.28,484,355,355,355,345,10,budget_bin
+Physics,Adaptive,<1.28,516,353,182,353,139,43,budget_bin
+Physics,Adaptive,>=1.28,484,484,468,484,437,31,budget_bin
+Physics,Adaptive90,<1.28,516,0,0,0,0,0,budget_bin
+Physics,Adaptive90,>=1.28,484,359,359,359,351,8,budget_bin
+Physics,Static,<1.28,516,353,313,313,132,221,budget_bin
+Physics,Static,>=1.28,484,484,483,483,431,53,budget_bin
+Physics,Static90,<1.28,516,0,0,0,0,0,budget_bin
+Physics,Static90,>=1.28,484,359,359,359,350,9,budget_bin
+Pooled,Adaptive,<1.28,516,411,190,411,120,70,budget_bin
+Pooled,Adaptive,>=1.28,484,484,468,484,417,51,budget_bin
+Pooled,Adaptive90,<1.28,516,0,0,0,0,0,budget_bin
+Pooled,Adaptive90,>=1.28,484,238,238,238,228,10,budget_bin
+Pooled,Static,<1.28,516,411,302,302,85,326,budget_bin
+Pooled,Static,>=1.28,484,484,481,481,400,84,budget_bin
+Pooled,Static90,<1.28,516,0,0,0,0,0,budget_bin
+Pooled,Static90,>=1.28,484,238,238,238,228,10,budget_bin

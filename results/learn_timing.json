@@ -1,0 +1,12 @@
+{
+  "hybrid_fit_ms": 2.1950600000195664,
+  "rf_fit_ms": 469.50992399996494,
+  "sklearn": "1.8.0",
+  "rf_pickle_bytes": 1467216,
+  "hybrid_bytes": 40,
+  "Pooled_batch_us_per64": 0.2525360000049659,
+  "Physics_batch_us_per64": 0.27308600004971595,
+  "Linear_batch_us_per64": 0.2702289999660934,
+  "Hybrid_batch_us_per64": 0.2464239999540041,
+  "Forest_batch_us_per64": 299.59670699997787
+}
